@@ -115,10 +115,9 @@ a:focus-visible { outline: 2px solid #800000; outline-offset: 3px; }
 
 address { font-style: normal; }
 
-.publication-list li { padding-left: .3rem; }
-.publication-title, .publication-authors, .publication-meta { display: block; }
-.publication-title { font-style: normal; font-weight: 700; }
-.publication-meta { font-size: .95rem; color: #444; }
+.publication-list li { padding-left: .3rem; font-size: .9em; }
+.publication-title { font-style: normal; font-weight: normal; }
+.publication-meta { display: block; font-size: .95rem; color: #444; }
 
 .site-footer {
   margin-top: 60px;
